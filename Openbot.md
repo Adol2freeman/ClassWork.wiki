@@ -1,1 +1,1 @@
-[官網][https://www.openbot.org]
+[官網](https://www.openbot.org)
